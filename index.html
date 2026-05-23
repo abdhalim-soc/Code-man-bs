@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAN Bengkulu Selatan | Hebat Bermartabat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js'></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(15px); }
+        .gradient-hero { background: linear-gradient(135deg, #059669 0%, #10b981 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <nav class="fixed w-full z-50 glass border-b border-emerald-100 p-4 px-8 flex justify-between items-center">
+        <div class="font-black text-emerald-800 text-xl">MAN BS</div>
+        <div class="hidden md:flex space-x-8 font-bold text-sm text-slate-600">
+            <a href="#home" class="hover:text-emerald-600">Beranda</a>
+            <a href="#profil" class="hover:text-emerald-600">Profil</a>
+            <a href="#fasilitas" class="hover:text-emerald-600">Fasilitas</a>
+            <a href="#berita" class="hover:text-emerald-600">Berita</a>
+            <a href="#kalender" class="hover:text-emerald-600">Jadwal</a>
+        </div>
+    </nav>
+
+    <header id="home" class="gradient-hero pt-40 pb-32 px-6 text-center text-white">
+        <h1 class="text-5xl md:text-6xl font-black mb-6" data-aos="fade-up">MAN BENGKULU SELATAN</h1>
+        <p class="text-lg md:text-xl opacity-90 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">Hebat Bermartabat, Mandiri Berprestasi, Serta Berahklakul Karimah. Menyongsong masa depan dengan teknologi dan iman.</p>
+    </header>
+
+    <main class="container mx-auto px-6 py-16 space-y-24">
+
+        <section id="profil" class="grid md:grid-cols-2 gap-12 items-center" data-aos="fade-up">
+            <div>
+                <h2 class="text-3xl font-bold mb-6 text-emerald-800">Pengantar Kepala Sekolah</h2>
+                <p class="text-slate-600 leading-relaxed mb-4">Assalammu'alaikum. Dalam rangka penerapan kurikulum merdeka, sarana pembelajaran ini bertujuan untuk mempermudah MAN Bengkulu Selatan melaksanakan program tersebut.</p>
+                <p class="text-slate-600 leading-relaxed">Teknologi informasi sangat membantu warga Madrasah dalam berinteraksi serta mengintegrasikan teknologi dalam proses belajar mengajar.</p>
+            </div>
+            <div class="h-80 bg-emerald-100 rounded-3xl shadow-inner border-4 border-white shadow-xl"></div>
+        </section>
+
+        <section id="fasilitas" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-12 text-center">Fasilitas Online Madrasah</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-8 bg-white rounded-3xl border hover:border-emerald-500 transition shadow-sm"><i class="fa fa-book text-3xl text-emerald-600 mb-4"></i><h4 class="font-bold">Perpustakaan</h4><p class="text-xs text-slate-500 mt-2">Akses buku digital.</p></div>
+                <div class="p-8 bg-white rounded-3xl border hover:border-emerald-500 transition shadow-sm"><i class="fa fa-tv text-3xl text-emerald-600 mb-4"></i><h4 class="font-bold">eLearning</h4><p class="text-xs text-slate-500 mt-2">Belajar tanpa batas.</p></div>
+                <div class="p-8 bg-white rounded-3xl border hover:border-emerald-500 transition shadow-sm"><i class="fa fa-eye text-3xl text-emerald-600 mb-4"></i><h4 class="font-bold">Info Belajar</h4><p class="text-xs text-slate-500 mt-2">Pantau perkembangan.</p></div>
+                <div class="p-8 bg-white rounded-3xl border hover:border-emerald-500 transition shadow-sm"><i class="fa fa-user-plus text-3xl text-emerald-600 mb-4"></i><h4 class="font-bold">PPDB</h4><p class="text-xs text-slate-500 mt-2">Pendaftaran online.</p></div>
+                <div class="p-8 bg-white rounded-3xl border hover:border-emerald-500 transition shadow-sm"><i class="fa fa-tint text-3xl text-emerald-600 mb-4"></i><h4 class="font-bold">Konseling</h4><p class="text-xs text-slate-500 mt-2">Bimbingan bakat.</p></div>
+                <div class="p-8 bg-white rounded-3xl border hover:border-emerald-500 transition shadow-sm"><i class="fa fa-wifi text-3xl text-emerald-600 mb-4"></i><h4 class="font-bold">Internet</h4><p class="text-xs text-slate-500 mt-2">Jaringan sekolah.</p></div>
+            </div>
+        </section>
+
+        <section id="berita" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-8">Berita Terbaru</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-3xl shadow border">
+                    <h3 class="font-bold mb-2">Pelepasan Siswa Kelas XII</h3>
+                    <p class="text-sm text-slate-500">Momen haru penuh kebanggaan untuk seluruh siswa...</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="kalender" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-8">Kalender Agenda</h2>
+            <div id='calendar' class="bg-white p-6 rounded-3xl shadow"></div>
+        </section>
+
+    </main>
+
+    <footer id="kontak" class="bg-slate-900 text-white py-16 px-6">
+        <div class="container mx-auto grid md:grid-cols-3 gap-12">
+            <div><h4 class="font-bold mb-4 text-emerald-400">INFO KONTAK</h4><p class="text-sm">Phone: 73921204</p><p class="text-sm">Email: Info@manbengkuluselatan.sch.id</p></div>
+            <div><h4 class="font-bold mb-4 text-emerald-400">FAQ</h4><p class="text-sm">Cara daftar member?</p></div>
+            <div class="bg-slate-800 p-6 rounded-2xl"><h4 class="font-bold mb-2">Kirim Pesan</h4><input class="w-full p-2 rounded mb-2 text-slate-900" placeholder="Pesan anda..."><button class="bg-emerald-600 px-4 py-2 rounded font-bold">Kirim</button></div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+        document.addEventListener('DOMContentLoaded', function() {
+            var calendar = new FullCalendar.Calendar(document.getElementById('calendar'), {
+                initialView: 'dayGridMonth',
+                events: [{ title: 'UTS', start: '2026-05-28' }]
+            });
+            calendar.render();
+        });
+    </script>
+</body>
+</html>
